@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BakeHers design system — soft pastel bakery
+   All colors HSL. */
+
+@layer base {
+  :root {
+    --background: 35 50% 97%;          /* warm cream */
+    --foreground: 20 30% 18%;          /* deep cocoa */
+
+    --card: 35 60% 99%;
+    --card-foreground: 20 30% 18%;
+
+    --popover: 35 60% 99%;
+    --popover-foreground: 20 30% 18%;
+
+    --primary: 345 70% 70%;            /* blush pink */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 340 90% 85%;
+
+    --secondary: 30 55% 90%;           /* soft caramel cream */
+    --secondary-foreground: 20 30% 18%;
+
+    --muted: 35 35% 93%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 25 45% 35%;              /* milk chocolate */
+    --accent-foreground: 35 60% 97%;
+
+    --chocolate: 22 50% 25%;           /* dark chocolate */
+    --chocolate-foreground: 35 60% 97%;
+
+    --cream: 35 60% 95%;
+    --strawberry: 350 80% 65%;
+    --butterscotch: 35 75% 60%;
+    --vanilla: 40 70% 88%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 30% 88%;
+    --input: 30 30% 88%;
+    --ring: 345 70% 70%;
+
+    --radius: 1rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(35 60% 96%) 0%, hsl(345 70% 92%) 50%, hsl(20 40% 88%) 100%);
+    --gradient-pink: linear-gradient(135deg, hsl(345 80% 78%), hsl(340 90% 88%));
+    --gradient-cocoa: linear-gradient(135deg, hsl(25 45% 35%), hsl(20 40% 25%));
+    --gradient-soft: linear-gradient(180deg, hsl(35 60% 99%), hsl(30 55% 94%));
+
+    --shadow-soft: 0 10px 40px -10px hsl(345 60% 70% / 0.25);
+    --shadow-cake: 0 30px 60px -20px hsl(20 40% 30% / 0.35);
+    --shadow-card: 0 8px 24px -8px hsl(20 30% 30% / 0.12);
+
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4 { @apply font-display; }
+}
+
+@layer utilities {
+  .gradient-hero { background: var(--gradient-hero); }
+  .gradient-pink { background: var(--gradient-pink); }
+  .gradient-cocoa { background: var(--gradient-cocoa); }
+  .gradient-soft { background: var(--gradient-soft); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-cake { box-shadow: var(--shadow-cake); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .transition-smooth { transition: var(--transition-smooth); }
+
+  .glass {
+    background: hsl(35 60% 99% / 0.7);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .text-balance { text-wrap: balance; }
+}
